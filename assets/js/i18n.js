@@ -47,7 +47,7 @@ const I18N = {
       fact4n: '2',
       fact4l: 'companies founded / co-owned',
       p1: 'I\'m a frontend developer and founder based in <strong>Žilina, Slovakia</strong>. Over the last years I\'ve built the frontend of production systems for government, health insurance, finance and transport, led development of fitness and gardening apps — and started a growing family of my own products.',
-      p2: 'I founded my own studio <strong>MATROSOFT s.r.o.</strong>, co-own <strong>Dakoty Studio</strong>, and led development of <strong>GardenYX</strong> and <strong>FitJam</strong>, frontend and backend. At <strong>Asseco Central Europe</strong> I worked on the frontend of large-scale mobile and web projects such as VšZP, U+ and Slovak government e-wallet apps, and helped out on the backend.',
+      p2: 'I run my own studio <strong>MATROSOFT s.r.o.</strong>, co-own <strong>Dakoty Studio</strong>, and led development of <strong>GardenYX</strong> and <strong>FitJam</strong>, frontend and backend. At <strong>Asseco Central Europe</strong> I worked on the frontend of large-scale mobile and web projects such as VšZP, U+ and Slovak government e-wallet apps, and helped out on the backend.',
       p3: 'I hold a master\'s degree from the <strong>Faculty of Informatics and Information Technologies, STU Bratislava</strong>. Away from the keyboard: economics, fitness, cars and motorcycles.',
       skillsMobile: 'Mobile',
       skillsFrontend: 'Frontend',
@@ -60,14 +60,14 @@ const I18N = {
       label: 'Experience',
       title: 'Where I\'ve worked',
       sub: 'Product teams, my own studio and long-term client work.',
-      e1p: 'Jun 2025 — Dec 2026',
+      e1p: 'Jun 2025 — Present',
       e1r: 'Owner & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina, Slovakia',
-      e1d: 'My own software studio. Built Polier — a white-label information system for construction companies — and delivered full-stack client work.',
-      e2p: 'Mar 2025 — Dec 2026',
+      e1d: 'My own software studio. Building Polier — a white-label information system for construction companies — and delivering full-stack client work.',
+      e2p: 'Mar 2025 — Present',
       e2r: 'Co-owner & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
-      e2d: 'Product studio. Led development of Dakoty-AI, a multi-model AI chat assistant.',
+      e2d: 'Product studio. Leading development of Dakoty-AI, a multi-model AI chat assistant.',
       e3p: 'Jan 2025 — Jun 2026',
       e3r: 'Lead Developer',
       e3c: 'Joina Garden s.r.o.',
@@ -145,7 +145,6 @@ const I18N = {
     status: {
       live: 'Live in production',
       dev: 'In development',
-      pre: 'Pre-release',
       proto: 'Prototype',
       exp: 'Experiment',
       daily: 'In daily use',
@@ -218,7 +217,7 @@ const I18N = {
       polier: {
         tagline: 'White-label, multi-tenant information system for construction and scaffolding companies — built by my studio, MATROSOFT.',
         role: 'Founder & Lead Developer',
-        ov1: 'Polier digitizes the daily operations of construction firms. The first tenant is MK Gerüstbau, a scaffolding company in Germany. Field workers use an offline-capable Expo app for GPS attendance and geotagged daily photo reports; managers run the company from a Next.js dashboard.',
+        ov1: 'Polier is in development and not in production yet. It will digitize the daily operations of construction firms, with MK Gerüstbau, a scaffolding company in Germany, as the planned first tenant. Field workers will use an offline-capable Expo app for GPS attendance and geotagged daily photo reports; managers will run the company from a Next.js dashboard.',
         ov2: 'Modules cover projects & CRM, HR (leave, sick days, certifications), workplace safety, warehouse, fleet, worker housing, internal communication and e-signed contracts — governed by role-based access control with seven roles, localized into Slovak, English and German.',
         features: [
           'GPS attendance for field workers with offline support',
@@ -228,7 +227,7 @@ const I18N = {
           'Role-based access control with 7 roles',
           'Multi-tenant white-label architecture, i18n SK / EN / DE'
         ],
-        roleDesc: 'Polier is my own product: as founder of MATROSOFT s.r.o. I designed the architecture and led development end-to-end — the Express + Prisma + PostgreSQL API, the Next.js 14 web apps and the Expo field app.'
+        roleDesc: 'Polier is my own product: as founder of MATROSOFT s.r.o. I designed the architecture and lead development end-to-end — the Express + Prisma + PostgreSQL API, the Next.js 14 web apps and the Expo field app.'
       },
 
       hillconqueror: {
@@ -428,7 +427,7 @@ const I18N = {
       fact4n: '2',
       fact4l: 'založené / spoluvlastnené firmy',
       p1: 'Som frontend vývojár a zakladateľ zo <strong>Žiliny</strong>. Za posledné roky som staval frontend produkčných systémov pre štátnu správu, zdravotnú poisťovňu, financie a dopravu, viedol vývoj fitness a záhradníckej aplikácie — a budujem rastúcu rodinu vlastných produktov.',
-      p2: 'Založil som vlastné štúdio <strong>MATROSOFT s.r.o.</strong>, som spolumajiteľom <strong>Dakoty Studio</strong> a ako lead developer som postavil <strong>GardenYX</strong> a <strong>FitJam</strong> — frontend aj backend. V <strong>Asseco Central Europe</strong> som robil frontend veľkých mobilných a webových projektov ako VšZP, U+ a mobilné aplikácie štátnej e-peňaženky a pomáhal aj na backende.',
+      p2: 'Vediem vlastné štúdio <strong>MATROSOFT s.r.o.</strong>, som spolumajiteľom <strong>Dakoty Studio</strong> a ako lead developer som postavil <strong>GardenYX</strong> a <strong>FitJam</strong> — frontend aj backend. V <strong>Asseco Central Europe</strong> som robil frontend veľkých mobilných a webových projektov ako VšZP, U+ a mobilné aplikácie štátnej e-peňaženky a pomáhal aj na backende.',
       p3: 'Vyštudoval som inžinierske štúdium na <strong>Fakulte informatiky a informačných technológií STU v Bratislave</strong>. Mimo klávesnice: ekonómia, fitness, autá a motorky.',
       skillsMobile: 'Mobil',
       skillsFrontend: 'Frontend',
@@ -441,14 +440,14 @@ const I18N = {
       label: 'Skúsenosti',
       title: 'Kde som pracoval',
       sub: 'Produktové tímy, vlastné štúdio a dlhodobá práca pre klientov.',
-      e1p: 'Jún 2025 — December 2026',
+      e1p: 'Jún 2025 — súčasnosť',
       e1r: 'Majiteľ & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina',
-      e1d: 'Vlastné softvérové štúdio. Postavil som Polier — white-label informačný systém pre stavebné firmy — a dodával full-stack riešenia pre klientov.',
-      e2p: 'Marec 2025 — December 2026',
+      e1d: 'Vlastné softvérové štúdio. Staviam Polier — white-label informačný systém pre stavebné firmy — a dodávam full-stack riešenia pre klientov.',
+      e2p: 'Marec 2025 — súčasnosť',
       e2r: 'Spolumajiteľ & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
-      e2d: 'Produktové štúdio. Viedol som vývoj Dakoty-AI — multimodelového AI chat asistenta.',
+      e2d: 'Produktové štúdio. Vediem vývoj Dakoty-AI — multimodelového AI chat asistenta.',
       e3p: 'Január 2025 — Jún 2026',
       e3r: 'Lead Developer',
       e3c: 'Joina Garden s.r.o.',
@@ -526,7 +525,6 @@ const I18N = {
     status: {
       live: 'V produkcii',
       dev: 'Vo vývoji',
-      pre: 'Pred vydaním',
       proto: 'Prototyp',
       exp: 'Experiment',
       daily: 'V dennom používaní',
@@ -599,7 +597,7 @@ const I18N = {
       polier: {
         tagline: 'White-label multi-tenant informačný systém pre stavebné a lešenárske firmy — produkt môjho štúdia MATROSOFT.',
         role: 'Zakladateľ & Lead Developer',
-        ov1: 'Polier digitalizuje každodennú prevádzku stavebných firiem. Prvým nasadením je MK Gerüstbau, lešenárska firma v Nemecku. Pracovníci v teréne používajú offline Expo aplikáciu na GPS dochádzku a denné fotoreporty s geolokáciou; manažéri riadia firmu z Next.js dashboardu.',
+        ov1: 'Polier je vo vývoji a zatiaľ nie je v produkcii. Bude digitalizovať každodennú prevádzku stavebných firiem a prvým plánovaným zákazníkom je MK Gerüstbau, lešenárska firma v Nemecku. Pracovníci v teréne budú používať offline Expo aplikáciu na GPS dochádzku a denné fotoreporty s geolokáciou; manažéri budú riadiť firmu z Next.js dashboardu.',
         ov2: 'Moduly pokrývajú projekty a CRM, HR (dovolenky, PN-ky, certifikácie), BOZP, sklad, vozový park, ubytovanie pracovníkov, internú komunikáciu a elektronicky podpisované zmluvy — všetko riadené prístupovými rolami (7 rolí) a lokalizované do slovenčiny, angličtiny a nemčiny.',
         features: [
           'GPS dochádzka pre terénnych pracovníkov s offline podporou',
@@ -609,7 +607,7 @@ const I18N = {
           'Riadenie prístupu so 7 rolami (RBAC)',
           'Multi-tenant white-label architektúra, i18n SK / EN / DE'
         ],
-        roleDesc: 'Polier je môj vlastný produkt: ako zakladateľ MATROSOFT s.r.o. som navrhol architektúru a viedol vývoj od začiatku do konca — Express + Prisma + PostgreSQL API, Next.js 14 weby aj terénnu Expo aplikáciu.'
+        roleDesc: 'Polier je môj vlastný produkt: ako zakladateľ MATROSOFT s.r.o. som navrhol architektúru a vediem vývoj od začiatku do konca — Express + Prisma + PostgreSQL API, Next.js 14 weby aj terénnu Expo aplikáciu.'
       },
 
       hillconqueror: {
