@@ -47,7 +47,7 @@ const I18N = {
       fact4n: '2',
       fact4l: 'companies founded / co-owned',
       p1: 'I\'m a frontend developer and founder based in <strong>Žilina, Slovakia</strong>. Over the last years I\'ve built the frontend of production systems for government, health insurance, finance and transport, led development of fitness and gardening apps — and started a growing family of my own products.',
-      p2: 'I run my own studio <strong>MATROSOFT s.r.o.</strong>, co-own <strong>Dakoty Studio</strong>, and led development of <strong>GardenYX</strong> and <strong>FitJam</strong>, frontend and backend. At <strong>Asseco Central Europe</strong> I work on the frontend of large-scale mobile and web projects such as VšZP, U+ and Slovak government e-wallet apps, and help out on the backend.',
+      p2: 'I founded my own studio <strong>MATROSOFT s.r.o.</strong>, co-own <strong>Dakoty Studio</strong>, and led development of <strong>GardenYX</strong> and <strong>FitJam</strong>, frontend and backend. At <strong>Asseco Central Europe</strong> I worked on the frontend of large-scale mobile and web projects such as VšZP, U+ and Slovak government e-wallet apps, and helped out on the backend.',
       p3: 'I hold a master\'s degree from the <strong>Faculty of Informatics and Information Technologies, STU Bratislava</strong>. Away from the keyboard: economics, fitness, cars and motorcycles.',
       skillsMobile: 'Mobile',
       skillsFrontend: 'Frontend',
@@ -60,27 +60,27 @@ const I18N = {
       label: 'Experience',
       title: 'Where I\'ve worked',
       sub: 'Product teams, my own studio and long-term client work.',
-      e1p: 'Jun 2025 — Present',
+      e1p: 'Jun 2025 — Dec 2026',
       e1r: 'Owner & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina, Slovakia',
-      e1d: 'My own software studio. Building Polier — a white-label information system for construction companies — and delivering full-stack client work.',
-      e2p: 'Mar 2025 — Present',
+      e1d: 'My own software studio. Built Polier — a white-label information system for construction companies — and delivered full-stack client work.',
+      e2p: 'Mar 2025 — Dec 2026',
       e2r: 'Co-owner & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
-      e2d: 'Product studio. Leading development of Dakoty-AI, a multi-model AI chat assistant.',
-      e3p: 'Jan 2025 — Present',
+      e2d: 'Product studio. Led development of Dakoty-AI, a multi-model AI chat assistant.',
+      e3p: 'Jan 2025 — Dec 2026',
       e3r: 'Lead Developer',
       e3c: 'Joina Garden s.r.o.',
       e3d: 'GardenYX — AI plant identification & care app. Full-stack from scratch: Flutter app, TypeScript API, PostgreSQL and AI service integrations.',
-      e4p: 'Jul 2024 — Present',
+      e4p: 'Jul 2024 — Dec 2026',
       e4r: 'Frontend Developer',
       e4c: 'All Soft Corp s.r.o.',
       e4d: 'eFaktúra — frontend of the React Native mobile app (backend integration, caching, design system), plus work on the Java backend.',
-      e5p: 'Jan 2024 — Present',
+      e5p: 'Jan 2024 — Dec 2026',
       e5r: 'Lead Developer',
       e5c: 'FitJam Global Platform · Dubai, UAE',
       e5d: 'Global fitness platform. Flutter app and TypeScript backend built from scratch, plus the Swift integration for Apple Watch.',
-      e6p: 'Jan 2023 — Present',
+      e6p: 'Jan 2023 — Dec 2026',
       e6r: 'Frontend Developer',
       e6c: 'Asseco Central Europe, a.s.',
       e6d: 'Large-scale mobile & web projects: VšZP (Kotlin, Swift, web), U+ SK/CZ & CH/AT, PGSK, NICL (React Native), E-peňaženka — Slovak government mobile apps. Frontend, help on the backend and automated tests across all of them.',
@@ -145,6 +145,7 @@ const I18N = {
     status: {
       live: 'Live in production',
       dev: 'In development',
+      pre: 'Pre-release',
       proto: 'Prototype',
       exp: 'Experiment',
       daily: 'In daily use',
@@ -152,10 +153,11 @@ const I18N = {
     },
 
     time: {
-      since2023: '2023 — Present',
-      since2024: '2024 — Present',
+      y2023: '2023 — 2026',
+      y2024: '2024 — 2026',
+      y2025: '2025 — 2026',
+      y2026: '2026',
       since2025: '2025 — Present',
-      since2026: '2026 — Present',
       in2025: '2025'
     },
 
@@ -226,7 +228,7 @@ const I18N = {
           'Role-based access control with 7 roles',
           'Multi-tenant white-label architecture, i18n SK / EN / DE'
         ],
-        roleDesc: 'Polier is my own product: as founder of MATROSOFT s.r.o. I designed the architecture and lead development end-to-end — the Express + Prisma + PostgreSQL API, the Next.js 14 web apps and the Expo field app.'
+        roleDesc: 'Polier is my own product: as founder of MATROSOFT s.r.o. I designed the architecture and led development end-to-end — the Express + Prisma + PostgreSQL API, the Next.js 14 web apps and the Expo field app.'
       },
 
       hillconqueror: {
@@ -295,7 +297,7 @@ const I18N = {
         tagline: 'The official app of Slovakia\'s largest health insurance company — a digital insurance card, health records and e-prescriptions in every pocket.',
         role: 'Frontend Developer · backend support',
         ov1: 'The VšZP mobile app ("Apka VšZP") and web give policyholders of Všeobecná zdravotná poisťovňa — the largest Slovak public health insurer — a digital insurance card (including the European EHIC) for themselves and their children, access to health records and e-prescriptions with drug-interaction warnings, overviews of provided care, and the "Peňaženka zdravia" benefits program.',
-        ov2: 'The app also finds nearby doctors, pharmacies and emergency services, signs users in with facial biometrics, and is localized into Slovak, English and Hungarian. I work on it at Asseco Central Europe as part of a long-running product team.',
+        ov2: 'The app also finds nearby doctors, pharmacies and emergency services, signs users in with facial biometrics, and is localized into Slovak, English and Hungarian. I worked on it at Asseco Central Europe as part of a long-running product team.',
         features: [
           'Digital insurance card incl. the European EHIC — for you and your children',
           'Health records and e-prescriptions with drug-interaction warnings',
@@ -304,7 +306,7 @@ const I18N = {
           'Biometric (face) sign-in',
           'Localized into Slovak, English and Hungarian'
         ],
-        roleDesc: 'At Asseco Central Europe I develop the native mobile frontends — Android (Kotlin) and iOS (Swift) — and the web, help out on the backend, and build the automated test suites that guard every release.'
+        roleDesc: 'At Asseco Central Europe I developed the native mobile frontends — Android (Kotlin) and iOS (Swift) — and the web, helped out on the backend, and built the automated test suites that guard every release.'
       },
 
       nicl: {
@@ -319,7 +321,7 @@ const I18N = {
           'Bluetooth-beacon PAYGO check-in mode in cities',
           'React Native mobile apps + web app (cyril.sk)'
         ],
-        roleDesc: 'At Asseco Central Europe I develop the React Native frontends — the mobile apps and the web — help out on the backend and write automated tests for the platform.'
+        roleDesc: 'At Asseco Central Europe I developed the React Native frontends — the mobile apps and the web — helped out on the backend and wrote automated tests for the platform.'
       },
 
       epenazenka: {
@@ -333,7 +335,7 @@ const I18N = {
           'Chronological purchase history and spending overview',
           'Direct reporting of suspicious receipts'
         ],
-        roleDesc: 'I work on the frontend of the mobile applications, help out on the backend and cover the apps with automated tests.'
+        roleDesc: 'I worked on the frontend of the mobile applications, helped out on the backend and covered the apps with automated tests.'
       },
 
       youplus: {
@@ -348,7 +350,7 @@ const I18N = {
           'Claims reporting and document center',
           'Runs on Asseco\'s IooX insurance platform'
         ],
-        roleDesc: 'At Asseco Central Europe I develop the web frontends for the SK/CZ and CH/AT markets, help out on the backend and maintain their automated test suites.'
+        roleDesc: 'At Asseco Central Europe I developed the web frontends for the SK/CZ and CH/AT markets, helped out on the backend and maintained their automated test suites.'
       },
 
       pgsk: {
@@ -361,7 +363,7 @@ const I18N = {
           'Client & advisor portal with SSO',
           'Fully digital insurance flows on the IooX platform'
         ],
-        roleDesc: 'At Asseco Central Europe I work on the frontend of the web platform, help out on the backend and write its automated tests.'
+        roleDesc: 'At Asseco Central Europe I worked on the frontend of the web platform, helped out on the backend and wrote its automated tests.'
       },
 
       efaktura: {
@@ -369,7 +371,7 @@ const I18N = {
         role: 'Frontend Developer · backend support',
         status: 'Web live · mobile app coming soon',
         ov1: 'eFaktúra (eInvoice) is the certified Slovak Peppol Access Point of All Soft Corp — the service companies use to send and receive structured e-invoices over the European Peppol network. From 1 January 2027, e-invoicing becomes mandatory for Slovak businesses, so correctness and stability come before new features.',
-        ov2: 'The web portal is live in production. We are now building the mobile app for iOS and Android in React Native, and it has not been released yet. The app has no backend or accounts of its own: users sign in with their eFaktúra account and work against the same API as the web portal. Accounting features planned for later are already in the code behind a central feature-flag registry, ready to be switched on once the platform supports them.',
+        ov2: 'The web portal is live in production. The mobile app for iOS and Android is built in React Native and has not been released yet. The app has no backend or accounts of its own: users sign in with their eFaktúra account and work against the same API as the web portal. Accounting features planned for later are already in the code behind a central feature-flag registry, ready to be switched on once the platform supports them.',
         features: [
           'Sign-in with the eFaktúra account and an e-mail code, plus a PIN and Face ID / fingerprint app lock',
           'Received e-invoices and credit notes from the Peppol network — detail, PDF and XML',
@@ -379,7 +381,7 @@ const I18N = {
           'Company profile, switching between companies, team members and invitations',
           'Push notifications the moment a new invoice arrives'
         ],
-        roleDesc: 'I build the frontend of the React Native mobile app — architecture, screens, a typed API client generated from the backend OpenAPI contract, tests and release builds. I also work on the backend: for push notifications the Access Point publishes accepted invoices to Kafka, and the Java / Spring Boot backend sends pushes straight through APNs and FCM, with per-company limits and device expiry.'
+        roleDesc: 'I built the frontend of the React Native mobile app — architecture, screens, a typed API client generated from the backend OpenAPI contract, tests and release builds. I also worked on the backend: for push notifications the Access Point publishes accepted invoices to Kafka, and the Java / Spring Boot backend sends pushes straight through APNs and FCM, with per-company limits and device expiry.'
       }
     }
   },
@@ -426,7 +428,7 @@ const I18N = {
       fact4n: '2',
       fact4l: 'založené / spoluvlastnené firmy',
       p1: 'Som frontend vývojár a zakladateľ zo <strong>Žiliny</strong>. Za posledné roky som staval frontend produkčných systémov pre štátnu správu, zdravotnú poisťovňu, financie a dopravu, viedol vývoj fitness a záhradníckej aplikácie — a budujem rastúcu rodinu vlastných produktov.',
-      p2: 'Vediem vlastné štúdio <strong>MATROSOFT s.r.o.</strong>, som spolumajiteľom <strong>Dakoty Studio</strong> a ako lead developer som postavil <strong>GardenYX</strong> a <strong>FitJam</strong> — frontend aj backend. V <strong>Asseco Central Europe</strong> robím frontend veľkých mobilných a webových projektov ako VšZP, U+ a mobilné aplikácie štátnej e-peňaženky a pomáham aj na backende.',
+      p2: 'Založil som vlastné štúdio <strong>MATROSOFT s.r.o.</strong>, som spolumajiteľom <strong>Dakoty Studio</strong> a ako lead developer som postavil <strong>GardenYX</strong> a <strong>FitJam</strong> — frontend aj backend. V <strong>Asseco Central Europe</strong> som robil frontend veľkých mobilných a webových projektov ako VšZP, U+ a mobilné aplikácie štátnej e-peňaženky a pomáhal aj na backende.',
       p3: 'Vyštudoval som inžinierske štúdium na <strong>Fakulte informatiky a informačných technológií STU v Bratislave</strong>. Mimo klávesnice: ekonómia, fitness, autá a motorky.',
       skillsMobile: 'Mobil',
       skillsFrontend: 'Frontend',
@@ -439,27 +441,27 @@ const I18N = {
       label: 'Skúsenosti',
       title: 'Kde som pracoval',
       sub: 'Produktové tímy, vlastné štúdio a dlhodobá práca pre klientov.',
-      e1p: 'Jún 2025 — súčasnosť',
+      e1p: 'Jún 2025 — December 2026',
       e1r: 'Majiteľ & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina',
-      e1d: 'Vlastné softvérové štúdio. Staviam Polier — white-label informačný systém pre stavebné firmy — a dodávam full-stack riešenia pre klientov.',
-      e2p: 'Marec 2025 — súčasnosť',
+      e1d: 'Vlastné softvérové štúdio. Postavil som Polier — white-label informačný systém pre stavebné firmy — a dodával full-stack riešenia pre klientov.',
+      e2p: 'Marec 2025 — December 2026',
       e2r: 'Spolumajiteľ & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
-      e2d: 'Produktové štúdio. Vediem vývoj Dakoty-AI — multimodelového AI chat asistenta.',
-      e3p: 'Január 2025 — súčasnosť',
+      e2d: 'Produktové štúdio. Viedol som vývoj Dakoty-AI — multimodelového AI chat asistenta.',
+      e3p: 'Január 2025 — December 2026',
       e3r: 'Lead Developer',
       e3c: 'Joina Garden s.r.o.',
       e3d: 'GardenYX — AI aplikácia na identifikáciu rastlín a starostlivosť o ne. Full-stack od nuly: Flutter appka, TypeScript API, PostgreSQL a integrácie AI služieb.',
-      e4p: 'Júl 2024 — súčasnosť',
+      e4p: 'Júl 2024 — December 2026',
       e4r: 'Frontend Developer',
       e4c: 'All Soft Corp s.r.o.',
       e4d: 'eFaktúra — frontend mobilnej aplikácie v React Native (napojenie na backend, cachovanie, dizajnový systém) a práca na backende v Jave.',
-      e5p: 'Január 2024 — súčasnosť',
+      e5p: 'Január 2024 — December 2026',
       e5r: 'Lead Developer',
       e5c: 'FitJam Global Platform · Dubaj, SAE',
       e5d: 'Globálna fitness platforma. Flutter aplikácia aj TypeScript backend postavené od nuly a Swift integrácia pre Apple Watch.',
-      e6p: 'Január 2023 — súčasnosť',
+      e6p: 'Január 2023 — December 2026',
       e6r: 'Frontend Developer',
       e6c: 'Asseco Central Europe, a.s.',
       e6d: 'Veľké mobilné a webové projekty: VšZP (Kotlin, Swift, web), U+ SK/CZ & CH/AT, PGSK, NICL (React Native), E-peňaženka — mobilné aplikácie pre štát. Frontend, výpomoc na backende a automatizované testy naprieč všetkými.',
@@ -524,6 +526,7 @@ const I18N = {
     status: {
       live: 'V produkcii',
       dev: 'Vo vývoji',
+      pre: 'Pred vydaním',
       proto: 'Prototyp',
       exp: 'Experiment',
       daily: 'V dennom používaní',
@@ -531,10 +534,11 @@ const I18N = {
     },
 
     time: {
-      since2023: '2023 — súčasnosť',
-      since2024: '2024 — súčasnosť',
+      y2023: '2023 — 2026',
+      y2024: '2024 — 2026',
+      y2025: '2025 — 2026',
+      y2026: '2026',
       since2025: '2025 — súčasnosť',
-      since2026: '2026 — súčasnosť',
       in2025: '2025'
     },
 
@@ -605,7 +609,7 @@ const I18N = {
           'Riadenie prístupu so 7 rolami (RBAC)',
           'Multi-tenant white-label architektúra, i18n SK / EN / DE'
         ],
-        roleDesc: 'Polier je môj vlastný produkt: ako zakladateľ MATROSOFT s.r.o. som navrhol architektúru a vediem vývoj od začiatku do konca — Express + Prisma + PostgreSQL API, Next.js 14 weby aj terénnu Expo aplikáciu.'
+        roleDesc: 'Polier je môj vlastný produkt: ako zakladateľ MATROSOFT s.r.o. som navrhol architektúru a viedol vývoj od začiatku do konca — Express + Prisma + PostgreSQL API, Next.js 14 weby aj terénnu Expo aplikáciu.'
       },
 
       hillconqueror: {
@@ -674,7 +678,7 @@ const I18N = {
         tagline: 'Oficiálna aplikácia najväčšej slovenskej zdravotnej poisťovne — digitálny preukaz, zdravotné záznamy a eRecepty v každom vrecku.',
         role: 'Frontend Developer · výpomoc na backende',
         ov1: 'Mobilná aplikácia VšZP („Apka VšZP") a web dávajú poistencom Všeobecnej zdravotnej poisťovne — najväčšej zdravotnej poisťovne na Slovensku — digitálny preukaz poistenca (vrátane európskeho EHIC) pre seba aj deti, prístup k zdravotným záznamom a eReceptom s upozorneniami na interakcie liekov, prehľad poskytnutej starostlivosti a benefitný program Peňaženka zdravia.',
-        ov2: 'Aplikácia tiež nájde najbližších lekárov, lekárne a pohotovosti, prihlasuje biometriou tváre a je lokalizovaná do slovenčiny, angličtiny a maďarčiny. Pracujem na nej v Asseco Central Europe ako súčasť dlhodobého produktového tímu.',
+        ov2: 'Aplikácia tiež nájde najbližších lekárov, lekárne a pohotovosti, prihlasuje biometriou tváre a je lokalizovaná do slovenčiny, angličtiny a maďarčiny. Pracoval som na nej v Asseco Central Europe ako súčasť dlhodobého produktového tímu.',
         features: [
           'Digitálny preukaz poistenca vrátane európskeho EHIC — pre vás aj vaše deti',
           'Zdravotné záznamy a eRecepty s upozorneniami na interakcie liekov',
@@ -683,7 +687,7 @@ const I18N = {
           'Biometrické prihlásenie tvárou',
           'Lokalizácia do slovenčiny, angličtiny a maďarčiny'
         ],
-        roleDesc: 'V Asseco Central Europe vyvíjam natívne mobilné frontendy — Android (Kotlin) a iOS (Swift) — aj web, pomáham na backende a staviam automatizované testy, ktoré strážia každé vydanie.'
+        roleDesc: 'V Asseco Central Europe som vyvíjal natívne mobilné frontendy — Android (Kotlin) a iOS (Swift) — aj web, pomáhal na backende a staval automatizované testy, ktoré strážia každé vydanie.'
       },
 
       nicl: {
@@ -698,7 +702,7 @@ const I18N = {
           'PAYGO check-in cez Bluetooth beacony v mestách',
           'React Native mobilné aplikácie + webová aplikácia (cyril.sk)'
         ],
-        roleDesc: 'V Asseco Central Europe vyvíjam React Native frontendy — mobilné aplikácie aj web — pomáham na backende a píšem automatizované testy platformy.'
+        roleDesc: 'V Asseco Central Europe som vyvíjal React Native frontendy — mobilné aplikácie aj web — pomáhal na backende a písal automatizované testy platformy.'
       },
 
       epenazenka: {
@@ -712,7 +716,7 @@ const I18N = {
           'Chronologická história nákupov a prehľad výdavkov',
           'Priame nahlásenie podozrivých bločkov'
         ],
-        roleDesc: 'Pracujem na frontende mobilných aplikácií, pomáham na backende a pokrývam aplikácie automatizovanými testami.'
+        roleDesc: 'Pracoval som na frontende mobilných aplikácií, pomáhal na backende a pokrýval aplikácie automatizovanými testami.'
       },
 
       youplus: {
@@ -727,7 +731,7 @@ const I18N = {
           'Hlásenie poistných udalostí a dokumentačné centrum',
           'Beží na poistnej platforme Asseco IooX'
         ],
-        roleDesc: 'V Asseco Central Europe vyvíjam webové frontendy pre trhy SK/CZ a CH/AT, pomáham na backende a udržiavam ich automatizované testovacie sady.'
+        roleDesc: 'V Asseco Central Europe som vyvíjal webové frontendy pre trhy SK/CZ a CH/AT, pomáhal na backende a udržiaval ich automatizované testovacie sady.'
       },
 
       pgsk: {
@@ -740,7 +744,7 @@ const I18N = {
           'Klientsky a poradenský portál so SSO',
           'Plne digitálne poistné procesy na platforme IooX'
         ],
-        roleDesc: 'V Asseco Central Europe pracujem na frontende webovej platformy, pomáham na backende a píšem jej automatizované testy.'
+        roleDesc: 'V Asseco Central Europe som pracoval na frontende webovej platformy, pomáhal na backende a písal jej automatizované testy.'
       },
 
       efaktura: {
@@ -748,7 +752,7 @@ const I18N = {
         role: 'Frontend Developer · výpomoc na backende',
         status: 'Web v produkcii · mobilná appka čoskoro',
         ov1: 'eFaktúra (eInvoice) je certifikovaný slovenský Peppol Access Point spoločnosti All Soft Corp — služba, cez ktorú firmy posielajú a prijímajú štruktúrované e-faktúry v európskej sieti Peppol. Od 1. januára 2027 je e-fakturácia pre slovenské firmy povinná, preto majú správnosť a stabilita prednosť pred novinkami.',
-        ov2: 'Webový portál je v produkcii. Teraz staviame mobilnú appku pre iOS a Android v React Native, ktorá ešte len vyjde. Appka nemá vlastný backend ani účty: používateľ sa prihlási účtom eFaktúry a pracuje s tým istým API ako webový portál. Účtovné funkcie plánované na neskôr sú už v kóde za centrálnym registrom prepínačov a zapnú sa, keď ich platforma bude podporovať.',
+        ov2: 'Webový portál je v produkcii. Mobilná appka pre iOS a Android je postavená v React Native a ešte len vyjde. Appka nemá vlastný backend ani účty: používateľ sa prihlási účtom eFaktúry a pracuje s tým istým API ako webový portál. Účtovné funkcie plánované na neskôr sú už v kóde za centrálnym registrom prepínačov a zapnú sa, keď ich platforma bude podporovať.',
         features: [
           'Prihlásenie účtom eFaktúry s kódom z e-mailu, zámok appky PIN-om, Face ID alebo odtlačkom',
           'Prijaté e-faktúry a dobropisy zo siete Peppol — detail, PDF a XML',
@@ -758,7 +762,7 @@ const I18N = {
           'Profil firmy, prepínanie medzi firmami, členovia tímu a pozvánky',
           'Push notifikácia hneď, ako príde nová faktúra'
         ],
-        roleDesc: 'Staviam frontend mobilnej aplikácie v React Native — architektúru, obrazovky, typový API klient generovaný z OpenAPI kontraktu backendu, testy aj release buildy. Pracujem aj na backende: kvôli push notifikáciám Access Point publikuje prijaté faktúry do Kafky a backend v Jave / Spring Boot posiela pushe priamo cez APNs a FCM, s limitmi na firmu a expiráciou zariadení.'
+        roleDesc: 'Postavil som frontend mobilnej aplikácie v React Native — architektúru, obrazovky, typový API klient generovaný z OpenAPI kontraktu backendu, testy aj release buildy. Pracoval som aj na backende: kvôli push notifikáciám Access Point publikuje prijaté faktúry do Kafky a backend v Jave / Spring Boot posiela pushe priamo cez APNs a FCM, s limitmi na firmu a expiráciou zariadení.'
       }
     }
   }
