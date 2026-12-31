@@ -393,6 +393,19 @@ svg { flex-shrink: 0; }
   .nav__inner { gap: 12px; }
   .nav__controls { gap: 4px; }
 }
+/* The name with its title is long: keep the whole header visible on small phones */
+@media (max-width: 400px) {
+  .nav__inner { gap: 8px; }
+  .nav__inner .nav__logo { gap: 8px; font-size: 15px; }
+  .nav__inner .nav__mark { width: 28px; height: 28px; }
+  .nav__controls { gap: 2px; }
+  .lang-toggle button { padding: 4px 8px; }
+  .theme-toggle,
+  .nav__burger { width: 36px; height: 36px; }
+}
+@media (max-width: 345px) {
+  .nav__inner .nav__mark { display: none; }
+}
 
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; }

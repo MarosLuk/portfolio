@@ -63,7 +63,7 @@ const I18N = {
       e1p: 'Jun 2025 — Present',
       e1r: 'Owner & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina, Slovakia',
-      e1d: 'My own software studio. Building Polier — a white-label information system for construction companies — and delivering full-stack client work.',
+      e1d: 'My own software studio. Building Polier — a white-label information system for construction companies — and delivering full-stack client work, including the foundation of AI voice agents for car dealers and dental clinics.',
       e2p: 'Mar 2025 — Present',
       e2r: 'Co-owner & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
@@ -95,7 +95,7 @@ const I18N = {
       title: 'Apps and websites in production',
       intro: 'Products I worked on — the frontend on client projects, frontend and backend where I led development. Each one has its own page with my role and the stack.',
       more: 'More projects',
-      moreSub: 'Products in development and tools I use every day.'
+      moreSub: 'Products in development, handed over projects and tools I use every day.'
     },
 
     stack: {
@@ -108,6 +108,7 @@ const I18N = {
       gardenyx: 'AI plant identification & care app — snap a photo, get a personalized care plan. Flutter + TypeScript + PostgreSQL.',
       fitjam: 'Global fitness & wellness platform — workouts, nutrition, community and live streaming. Live in production.',
       polier: 'White-label multi-tenant system for construction companies — GPS attendance, site reports, HR, fleet. Built by MATROSOFT.',
+      voiceagents: 'AI phone agents for car dealers, dental clinics and similar businesses — they answer calls and book appointments. Foundation by MATROSOFT.',
       hillconqueror: 'Gamified peak hunting — GPS + photo summit check-ins, trophies and leaderboards. Flutter + NestJS + PostGIS.',
       acrea: 'AI pipeline generating Slovak building documentation across 10 engineering professions, integrated with ArchiCAD.',
       ea: 'Personal AI chief-of-staff — Telegram, iMessage, mail, calendar, research and real-world bookings.',
@@ -148,7 +149,8 @@ const I18N = {
       proto: 'Prototype',
       exp: 'Experiment',
       daily: 'In daily use',
-      ongoing: 'Ongoing'
+      ongoing: 'Ongoing',
+      handed: 'Handed over'
     },
 
     time: {
@@ -230,6 +232,20 @@ const I18N = {
         roleDesc: 'Polier is my own product: as founder of MATROSOFT s.r.o. I designed the architecture and lead development end-to-end — the Express + Prisma + PostgreSQL API, the Next.js 14 web apps and the Expo field app.'
       },
 
+      voiceagents: {
+        tagline: 'AI phone agents for car dealers, dental clinics and similar businesses — they pick up the call and book the appointment.',
+        role: 'Founder & Lead Developer',
+        ov1: 'AI voice agents answer phone calls for businesses that live from appointments, such as car dealers and dental clinics. The caller speaks naturally and the agent handles the request during the call.',
+        ov2: 'In the version for dental clinics, the agent works as a receptionist: it checks the calendar through an API, offers a free slot and books it right away. The voice runs on ElevenLabs, the backend on Next.js with PostgreSQL.',
+        features: [
+          'Answers incoming calls in a natural voice',
+          'Finds a free slot and books it during the call',
+          'Moves and cancels existing appointments',
+          'Respects working hours, holidays, breaks and other bookings',
+          'Speaks Slovak, Czech, English, German and Hungarian'
+        ],
+        roleDesc: 'Under MATROSOFT s.r.o. I built the foundation of the product and then handed it over for further development. I also added the validation of requested times and the server deployment with Docker and nginx.'
+      },
       hillconqueror: {
         tagline: 'Gamified peak hunting — check in on summits with GPS and photos, collect trophies and beat your friends.',
         role: 'Creator & Full-stack Developer',
@@ -443,7 +459,7 @@ const I18N = {
       e1p: 'Jún 2025 — súčasnosť',
       e1r: 'Majiteľ & Lead Developer',
       e1c: 'MATROSOFT s.r.o. · Žilina',
-      e1d: 'Vlastné softvérové štúdio. Staviam Polier — white-label informačný systém pre stavebné firmy — a dodávam full-stack riešenia pre klientov.',
+      e1d: 'Vlastné softvérové štúdio. Staviam Polier — white-label informačný systém pre stavebné firmy — a dodávam full-stack riešenia pre klientov, napríklad základ AI hlasových agentov pre autodealerov a zubné ambulancie.',
       e2p: 'Marec 2025 — súčasnosť',
       e2r: 'Spolumajiteľ & Lead Developer',
       e2c: 'Dakoty Studio s.r.o.',
@@ -475,7 +491,7 @@ const I18N = {
       title: 'Appky a weby v produkcii',
       intro: 'Produkty, na ktorých som pracoval — frontend na klientskych projektoch, frontend aj backend tam, kde som viedol vývoj. Každý má vlastnú stránku s mojou rolou a technológiami.',
       more: 'Ďalšie projekty',
-      moreSub: 'Produkty vo vývoji a nástroje, ktoré denne používam.'
+      moreSub: 'Produkty vo vývoji, odovzdané projekty a nástroje, ktoré denne používam.'
     },
 
     stack: {
@@ -488,6 +504,7 @@ const I18N = {
       gardenyx: 'AI aplikácia na identifikáciu rastlín a starostlivosť — odfoťte rastlinu a dostanete plán starostlivosti na mieru. Flutter + TypeScript + PostgreSQL.',
       fitjam: 'Globálna fitness & wellness platforma — tréningy, výživa, komunita a live streaming. Beží v produkcii.',
       polier: 'White-label multi-tenant systém pre stavebné firmy — GPS dochádzka, denné hlásenia, HR, vozový park. Produkt MATROSOFT-u.',
+      voiceagents: 'AI hlasoví agenti pre autodealerov, zubné ambulancie a podobné firmy — zdvihnú telefón a dohodnú termín. Základ postavil MATROSOFT.',
       hillconqueror: 'Gamifikovaný lov vrcholov — GPS + foto check-iny na štítoch, trofeje a rebríčky. Flutter + NestJS + PostGIS.',
       acrea: 'AI pipeline generujúca slovenskú projektovú dokumentáciu pre 10 profesií, integrovaná s ArchiCAD-om.',
       ea: 'Osobný AI asistent — Telegram, iMessage, mail, kalendár, research a skutočné rezervácie.',
@@ -528,7 +545,8 @@ const I18N = {
       proto: 'Prototyp',
       exp: 'Experiment',
       daily: 'V dennom používaní',
-      ongoing: 'Priebežne'
+      ongoing: 'Priebežne',
+      handed: 'Odovzdané'
     },
 
     time: {
@@ -610,6 +628,20 @@ const I18N = {
         roleDesc: 'Polier je môj vlastný produkt: ako zakladateľ MATROSOFT s.r.o. som navrhol architektúru a vediem vývoj od začiatku do konca — Express + Prisma + PostgreSQL API, Next.js 14 weby aj terénnu Expo aplikáciu.'
       },
 
+      voiceagents: {
+        tagline: 'AI hlasoví agenti pre autodealerov, zubné ambulancie a podobné firmy — zdvihnú telefón a dohodnú termín.',
+        role: 'Zakladateľ & Lead Developer',
+        ov1: 'AI hlasoví agenti vybavujú telefonáty pre firmy, ktoré fungujú na termíny, napríklad autodealerov a zubné ambulancie. Volajúci hovorí prirodzene a agent jeho požiadavku vybaví priamo počas hovoru.',
+        ov2: 'Vo verzii pre zubné ambulancie funguje agent ako recepčná: cez API skontroluje kalendár, ponúkne voľný termín a hneď ho zarezervuje. Hlas beží na ElevenLabs, backend na Next.js s PostgreSQL.',
+        features: [
+          'Prijíma hovory prirodzeným hlasom',
+          'Nájde voľný termín a zarezervuje ho počas hovoru',
+          'Presúva a ruší existujúce termíny',
+          'Rešpektuje pracovné hodiny, sviatky, prestávky a iné rezervácie',
+          'Hovorí po slovensky, česky, anglicky, nemecky a maďarsky'
+        ],
+        roleDesc: 'V rámci MATROSOFT s.r.o. som postavil základ produktu a potom ho odovzdal na ďalší vývoj. Doplnil som aj kontrolu požadovaných termínov a nasadenie na server cez Docker a nginx.'
+      },
       hillconqueror: {
         tagline: 'Gamifikovaný lov vrcholov — check-iny na štítoch cez GPS a fotku, zbieranie trofejí a súboje s priateľmi.',
         role: 'Autor & Full-stack Developer',
